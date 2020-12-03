@@ -1,0 +1,1 @@
+Hello am 48 year man from somalia. Sorry for my bed england. I selled my wife return internet connection for play video game "conter stirk"
